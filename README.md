@@ -1,115 +1,110 @@
+<!-- Animated Neon Header Banner -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=215&section=header&text=ASHWATH%20HARISH&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=B.Com%20Business%20Analytics%20%7C%20Excel%20%26%20BI%20Specialist%20%7C%20Freelancer&descAlignY=63&descSize=17" width="100%" />
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&duration=3500&pause=900&color=6C63FF&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Ashwath+Harish+%F0%9F%91%8B;Business+Analytics+Student+%C2%B7+Bengaluru;Turning+messy+data+into+dashboards;Excel+%E2%80%A2+VBA+%E2%80%A2+HTML%2FJS+BI" alt="Typing animation: Ashwath Harish, Business Analytics Student" />
+<!-- Typing Animation Subtitle -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=C084FC&center=true&vCenter=true&width=760&lines=Turning+raw+data+into+executive+decisions+%F0%9F%93%8A;Excel+%26+VBA+Automation+%7C+Dashboard+Creation+%E2%9A%99%EF%B8%8F;Power+BI+%7C+Tableau+%7C+SQL+%7C+Python+%F0%9F%9A%80;Runner-Up+Inter-College+CFO+Event+%7C+Open+to+Internships+%F0%9F%8F%86" alt="Typing SVG" />
+  </a>
+</div>
 
-<p>
-  <a href="https://aqux17.github.io/"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-6C63FF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:mukkadians77@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-22D3EE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://linkedin.com/in/ashwathharish"><img src="https://img.shields.io/badge/LinkedIn-ashwathharish-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+<br/>
 
+<!-- Connect Badges -->
+<div align="center">
+  <a href="https://www.linkedin.com/in/ashwathharish" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:freelanceanalyticz@gmail.com">
+    <img src="https://img.shields.io/badge/Email-freelanceanalyticz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Aqux17">
+    <img src="https://img.shields.io/badge/GitHub-Aqux17-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Aqux17&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile Views" />
+</div>
+
+<br/>
+
+---
+
+### 💫 About Me
+
+- 🎓 **B.Com (Business Analytics)** at **Kristu Jayanti (Deemed to be University)**, Bengaluru *(Jul 2026 – May 2029)*
+- 💼 **Freelance Data Analyst** (`freelanceanalyticz@gmail.com`) — spreadsheet cleaning, data validation, business research, and interactive dashboards
+- 🏅 **Highlights:** Runner-up at **Inter-College CFO Event** • Active **Debate Society** member • Competitive **Athlete**
+- 🌐 **Languages & Tools:** Elementary **Spanish** (Duolingo Score 10) • Voice-first AI workflows via **Wispr Flow**
+- 🚀 **Open to:** Data Analytics / Business Research Internships (Bengaluru & Remote) & Freelance Projects
+
+---
+
+### 🛠️ Core Tech Stack & Analytics Skills
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Pivot_Tables_%26_Charts-0F766E?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data_Cleaning_%26_Validation-7C3AED?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Business_%26_Market_Research-1E293B?style=for-the-badge&logo=googlesheets&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Fluency_(Claude_%26_OpenAI)-10A37F?style=for-the-badge&logo=openai&logoColor=white" />
 </div>
 
 ---
 
-### 👋 About me
+### 🏆 Licenses, Certifications & Job Simulations
 
-- 🎓 First-year **B.Com Business Analytics** student at Kristu Jayanti University (2026–2029)
-- 🧹 I clean scattered datasets and restructure them into standardised reporting formats
-- 📊 I build interactive **Excel and HTML/JavaScript dashboards** for sales, profit and KPIs
-- ⚙️ I automate repetitive Excel work with **VBA macros** and regex parsing
-- 💹 I've done corporate valuation and common-size financial analysis in Excel
-- 🏆 1st place, Amazon acquisition pitch · 2nd place, Inter-College CFO Competition
-
----
-
-### 📈 Live dashboards
-
-| Dashboard | What it shows | Stack |
-| :--- | :--- | :--- |
-| **[Sales & Profit Command Centre](https://aqux17.github.io/aqux.17/dashboards/Sales_Profit_Command_Centre.html)** | KPI cards, click-to-filter charts, target leaderboards, discount heatmap, insights engine, searchable order table with CSV export | HTML · CSS · JS · Chart.js |
-| **[Sales & Profit Executive Dashboard](https://aqux17.github.io/aqux.17/dashboards/Sales_Profit_Executive_Dashboard.html)** | Period comparison, category/region/discount margin analysis, product matrix, seasonality heatmap, rep & customer leaderboards | HTML · CSS · JS · Chart.js |
-
-> Everything runs client-side in the browser: no backend, no install.
+| Credential | Issuer | Issued | Credential ID |
+| :--- | :--- | :--- | :--- |
+| **Internal Audit Job Simulation** | Goldman Sachs (Forage) | Dec 2026 | `6b27adca60c081e7819b49f3` |
+| **Operations Job Simulation** | Goldman Sachs (Forage) | Dec 2026 | `6b264e7a4b74cc086d029d63` |
+| **AI Foundations Badge** | OpenAI | Dec 2026 | `204757107` |
+| **Claude Academy: AI Fluency: Framework and Foundations** | Anthropic | Dec 2026 | `622bb65d9b7a1f2926eaa403936fe5af` |
+| **Data Analytics Essentials** | Cisco Networking Academy | Dec 2026 | Verified Badge |
+| **Data Visualisation: Empowering Business with Effective Insights** | Tata Group (Forage) | Oct 2026 | `6ab90de6a90bc14945273b9b` |
+| **Data Analytics Job Simulation** | Deloitte Australia (Forage) | Oct 2026 | `6adf5d1c718cebb68c16c06a` |
+| **Microsoft Excel (Self Learning)** | SkillCourse | Sep 2026 | `SC-7A60EC14DD` |
+| **Introduction to MS Excel** | Simplilearn | Aug 2026 | `10603093` |
 
 ---
 
-### 🛠️ Toolkit
+### 📌 Completed Work (Repos Being Pinned Manually)
 
-<p>
-  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel">
-  <img src="https://img.shields.io/badge/Excel%20VBA-0F6E3E?style=flat-square&logo=microsoftexcel&logoColor=white" alt="VBA">
-  <img src="https://img.shields.io/badge/Pivot%20Tables%20%26%20Slicers-1F6FEB?style=flat-square" alt="Pivot tables">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white" alt="PowerPoint">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</p>
-
-**Specialities:** Data cleaning & ETL · Ratio & common-size analysis · KPI modelling · Dashboard design · Process automation
+- **Commercial Sales Revenue Analysis & Interactive Dashboard** — Analyzed 1,000+ transaction records totaling **$509,593**.
+- **Executive Sales & Profit Command Centre (FY2024)** — Interactive sales and profitability tracking dashboard.
+- **Food Delivery Unstructured Transaction Data Cleansing Engine** — Parsed and normalized cluttered multi-pipe delimited transaction logs.
+- **500+ Leading US Companies Database** — Multi-source collection, validation, cleaning, and structuring in Excel.
+- **VBA & Dataset Automation** — Automated address parsing (740+ rows) and order log cleanup (580+ rows).
 
 ---
 
-### 📊 GitHub metrics
+### 🏆 GitHub Trophies
 
 <div align="center">
-
-![GitHub metrics](./github-metrics.svg)
-
+  <img src="https://github-profile-trophy.vercel.app/?username=Aqux17&theme=radical&no-frame=false&no-bg=false&margin-w=6&column=6" alt="GitHub Trophies" />
 </div>
 
 ---
 
-### 🧪 Selected projects
-
-- **Interactive Regional Sales & Target Tracking Dashboard**: Excel pivot tables and slicers tracking % target hit across 140+ sales executives.
-- **Automated Multi-File Consolidation Tool (VBA)**: combines disparate workbooks into one master sheet in under 60 seconds, with regex parsing for unformatted contact records.
-- **Scattered Dataset Restructuring (ETL)**: resolves pipe-delimited and misaligned transaction records into clean relational tables.
-- **Top 500 U.S. Corporation Benchmark**: reconciled revenue, profit, market cap and sector data with 100% validation.
-
----
-
-### 💼 Currently
-
-- 🤝 Independent Data Analytics & BI Consultant, Bengaluru (2026 – present)
-- 📚 B.Com Business Analytics, Kristu Jayanti University
-
----
-
-### 🏅 Certifications
-
-- **Introduction to MS Excel**: Simplilearn (SkillUp), Credential ID `10603093`
-- **Microsoft Excel (Self Learning)**: Skill Course, Credential ID `SC-7A60EC14DD`
-
----
-
-### 📫 Let's connect
-
-<p>
-  <a href="mailto:mukkadians77@gmail.com"><img src="https://img.shields.io/badge/Email-mukkadians77%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://linkedin.com/in/ashwathharish"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
- [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white)](https://aqux17.github.io/aqux.17/)
-</p>
+### 📊 GitHub Stats & Activity
 
 <div align="center">
-<sub>⭐ Thanks for visiting. Open to analytics internships and freelance dashboard work.</sub>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Aqux17&show_icons=true&theme=radical&include_all_commits=true&count_private=true&border_color=A855F7" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Aqux17&theme=radical&border=A855F7" />
 </div>
 
+<br/>
 
-<!--
-**Aqux17/Aqux17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aqux17&theme=react-dark&bg_color=0d1117&color=a855f7&line=ec4899&point=ffffff&area=true&hide_border=false" width="95%" />
+</div>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Animated Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=110&section=footer" width="100%" />
+</div>
